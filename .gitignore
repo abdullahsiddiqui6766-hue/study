@@ -1,0 +1,25 @@
+# Secrets
+.streamlit/secrets.toml
+*.env
+.env
+
+# Vector store / generated data
+.chroma_store/
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
